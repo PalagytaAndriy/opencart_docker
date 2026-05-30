@@ -1,0 +1,10 @@
+2026-05-30 20:59:38 - PHP Notice:  date_default_timezone_set(): Timezone ID 'Europe/Kyiv' is invalid in /var/www/catalog/controller/startup/startup.php on line 37
+2026-05-30 20:59:43 - PHP Notice:  date_default_timezone_set(): Timezone ID 'Europe/Kyiv' is invalid in /var/www/catalog/controller/startup/startup.php on line 37
+2026-05-30 20:59:46 - PHP Notice:  date_default_timezone_set(): Timezone ID 'Europe/Kyiv' is invalid in /var/www/admin/controller/startup/startup.php on line 17
+2026-05-30 20:59:46 - PHP Notice:  date_default_timezone_set(): Timezone ID 'Europe/Kyiv' is invalid in /var/www/catalog/controller/startup/startup.php on line 37
+2026-05-30 20:59:49 - PHP Notice:  date_default_timezone_set(): Timezone ID 'Europe/Kyiv' is invalid in /var/www/admin/controller/startup/startup.php on line 17
+2026-05-30 20:59:49 - PHP Notice:  date_default_timezone_set(): Timezone ID 'Europe/Kyiv' is invalid in /var/www/admin/controller/startup/startup.php on line 17
+2026-05-30 20:59:49 - PHP Notice:  date_default_timezone_set(): Timezone ID 'Europe/Kyiv' is invalid in /var/www/admin/controller/startup/startup.php on line 17
+2026-05-30 20:59:49 - PHP Notice:  date_default_timezone_set(): Timezone ID 'Europe/Kyiv' is invalid in /var/www/admin/controller/startup/startup.php on line 17
+2026-05-30 20:59:49 - PHP Notice:  date_default_timezone_set(): Timezone ID 'Europe/Kyiv' is invalid in /var/www/catalog/controller/startup/startup.php on line 37
+2026-05-30 20:59:58 - PHP Notice:  date_default_timezone_set(): Timezone ID 'Europe/Kyiv' is invalid in /var/www/catalog/controller/startup/startup.php on line 37
